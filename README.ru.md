@@ -45,6 +45,7 @@ cd ffmpeg-converter
 
 ## Другие инструменты автора
 
+- [Свой Telegram-бот](https://github.com/alexandercroft/telegram-media-bot/blob/main/README.ru.md) — присылаешь ссылку, получаешь файл или текст
 - [The TET](https://github.com/alexandercroft/the-tet/blob/main/README.ru.md) — скачивает медиа из YouTube, Instagram, TikTok, Threads и Telegram
 - [SCRIBE](https://github.com/alexandercroft/scribe/blob/main/README.ru.md) — переводит аудио и видео в текст прямо на Mac
 - [SCOUT](https://github.com/alexandercroft/scout/blob/main/README.ru.md) — собирает публичный контент конкурента и делает досье
