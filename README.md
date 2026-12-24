@@ -1,5 +1,7 @@
 # FFMPEG // Converter
 
+**English** · [Русский](README.ru.md)
+
 <p align="center"><img src="assets/preview.png" alt="FFMPEG Converter interface" width="860"></p>
 
 A tiny local web app that converts **any** media file into **MOV** (ProRes / H.264 /
@@ -106,6 +108,19 @@ install/check protocol the agent should follow (`./run.sh --check` → install m
 
 Files you upload are stored in `./uploads/` only during conversion and deleted right
 after. Nothing leaves your machine.
+
+## More tools by the author
+
+- [The TET](https://github.com/alexandercroft/the-tet) — downloads media from YouTube, Instagram, TikTok, Threads and Telegram
+- [SCRIBE](https://github.com/alexandercroft/scribe) — turns audio and video into text locally on a Mac
+- [SCOUT](https://github.com/alexandercroft/scout) — collects a competitor's public content and builds a dossier
+- [AI video editing](https://github.com/alexandercroft/ai-video-editing) — how to edit video with Claude Code or Codex
+
+## Author
+
+**Alexander Croft (Александр Крофт)** — blogger and teacher: Reels, personal brand and AI for content.
+
+[alexandercroft.com](https://alexandercroft.com) · [YouTube](https://www.youtube.com/channel/UCBrvDDFaPYonf-a8apTNDpA) · [Telegram](https://t.me/alexandercroft1) · [Instagram](https://instagram.com/alexandercroft)
 
 ## License
 
