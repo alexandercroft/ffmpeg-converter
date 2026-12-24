@@ -111,6 +111,7 @@ after. Nothing leaves your machine.
 
 ## More tools by the author
 
+- [WASH](https://github.com/alexandercroft/wash) — removes GPS, metadata and C2PA from photos and videos on your Mac
 - [Telegram media bot](https://github.com/alexandercroft/telegram-media-bot) — your own bot: a link in, a file or a transcript out
 - [The TET](https://github.com/alexandercroft/the-tet) — downloads media from YouTube, Instagram, TikTok, Threads and Telegram
 - [SCRIBE](https://github.com/alexandercroft/scribe) — turns audio and video into text locally on a Mac
